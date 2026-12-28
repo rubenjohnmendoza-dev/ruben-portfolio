@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Exogenous-Safe MCP: when undo isn&#x27;t enough</title>
+<meta name="description" content="Checks and repairs an AI agent&#x27;s plan before it runs. 28 of 30 held-out workflows without harm vs 2 for naive retry and 25 for guards alone. 0 of 23 official MCP write tools accept a key.">
+<meta name="author" content="Ruben John Mendoza">
+<link rel="canonical" href="https://rubenjohnmendoza-dev.github.io/ruben-portfolio/projects/exogenous-mcp/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Ruben John Mendoza">
+<meta property="og:title" content="Exogenous-Safe MCP: when undo isn&#x27;t enough">
+<meta property="og:description" content="Checks and repairs an AI agent&#x27;s plan before it runs. 28 of 30 held-out workflows without harm vs 2 for naive retry and 25 for guards alone. 0 of 23 official MCP write tools accept a key.">
+<meta property="og:url" content="https://rubenjohnmendoza-dev.github.io/ruben-portfolio/projects/exogenous-mcp/">
+<meta property="og:image" content="https://rubenjohnmendoza-dev.github.io/ruben-portfolio/projects/exogenous-mcp/preview.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Exogenous-Safe MCP: 24.1 million distinct states in the largest model check without an error, 0 of 23 official write tools accept a key, 28 of 30 held-out workflows without harm against 2 for naive retry, 118 of 118 deliberate breaks caught">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Exogenous-Safe MCP: when undo isn&#x27;t enough">
+<meta name="twitter:description" content="Checks and repairs an AI agent&#x27;s plan before it runs. 28 of 30 held-out workflows without harm vs 2 for naive retry and 25 for guards alone. 0 of 23 official MCP write tools accept a key.">
+<meta name="twitter:image" content="https://rubenjohnmendoza-dev.github.io/ruben-portfolio/projects/exogenous-mcp/preview.png">
+<meta name="twitter:image:alt" content="Exogenous-Safe MCP: 24.1 million distinct states in the largest model check without an error, 0 of 23 official write tools accept a key, 28 of 30 held-out workflows without harm against 2 for naive retry, 118 of 118 deliberate breaks caught">
+<script>
+// Adds a 1-second meta refresh for visitors. It is added by script because
+// link-preview bots can follow a plain refresh and lose the tags above.
+var refresh = document.createElement("meta");
+refresh.httpEquiv = "refresh";
+refresh.content = "1; url=https://github.com/rubenjohnmendoza-dev/exogenous-mcp";
+document.head.appendChild(refresh);
+</script>
+</head>
+<body style="margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#0a0f14;color:#f5f7fa;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;">
+<main style="max-width:680px;padding:48px 28px;text-align:center;">
+<p style="margin:0 0 18px;font-size:12px;letter-spacing:0.24em;color:#39d98a;font-weight:700;">MCP / TLA+ MODEL CHECKING / TOOL PROBING / PLAN REPAIR</p>
+<h1 style="margin:0;font-size:clamp(30px,5vw,48px);line-height:1.1;letter-spacing:-0.03em;">Exogenous-Safe MCP: when undo isn&#x27;t enough</h1>
+<p style="margin:20px 0 32px;font-size:clamp(15px,2.2vw,18px);line-height:1.6;color:#c9d3dd;">An AI agent ships a parcel, a later step is refused, and it recalls the parcel. Every system looks right again, but the customer has already acted on it. This project measures how MCP tools really behave, checks a plan against that before it starts, and repairs it. On 30 held-out workflows with injected faults, 28 ended without harm, against 2 for naive retry and 25 for good guards without the repair. It refuses to start when no safe plan exists. The workflows are invented, and the checks are bounded, not proofs.</p>
+<a href="https://github.com/rubenjohnmendoza-dev/exogenous-mcp" style="display:inline-block;padding:14px 26px;border-radius:8px;background:#39d98a;color:#04110a;font-weight:700;text-decoration:none;">View the project on GitHub</a>
+<p style="margin:28px 0 0;font-size:14px;color:#8fa0b1;">Opening GitHub. If nothing happens, use the button above.</p>
+</main>
+</body>
+</html>
